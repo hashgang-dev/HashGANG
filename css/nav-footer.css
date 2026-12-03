@@ -229,14 +229,14 @@ header.navbar {
 
 /* Nav CTA Button */
 .nav-btn-cta {
-  background: linear-gradient(135deg, #ff007f 0%, #7928ca 100%);
+  background: linear-gradient(135deg, #1b1038 0%, #120926 100%);
   color: #ffffff !important;
   font-weight: 800 !important;
   padding: 10px 22px !important;
   border-radius: 30px !important;
-  box-shadow: 0 4px 20px rgba(255, 0, 127, 0.4);
+  box-shadow: 0 4px 20px rgba(236, 72, 153, 0.35);
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1.5px solid rgba(236, 72, 153, 0.8);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -246,8 +246,9 @@ header.navbar {
 
 .nav-btn-cta:hover {
   transform: translateY(-2px) scale(1.04);
-  box-shadow: 0 8px 30px rgba(255, 0, 127, 0.7);
-  background: linear-gradient(135deg, #7928ca 0%, #ff007f 100%);
+  box-shadow: 0 8px 30px rgba(255, 0, 127, 0.55);
+  border-color: #ff007f;
+  background: linear-gradient(135deg, #281652 0%, #190d35 100%);
 }
 
 /* Hamburger Button */
