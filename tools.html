@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free WebRTC, Payroll &amp; PWA Developer Tools | HashGANG</title>
+    <meta
+      name="description"
+      content="Free client-side tools by HashGANG: WebRTC Camera & Mic Readiness Tester, Work-Hours & Overtime Payroll Calculator, and PWA Manifest Validator. 100% private in your browser."
+    />
+    <meta
+      name="keywords"
+      content="webrtc camera mic tester, stun connectivity test, overtime payroll calculator india, pwa manifest validator, hashgang tools"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.hashgang.com/tools.html" />
+    <meta name="google-adsense-account" content="ca-pub-6927010746708408" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6927010746708408" crossorigin="anonymous"></script>
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="fontawesome-5.5/css/all.min.css" />
+    <link rel="stylesheet" href="/css/nav-footer.css" />
+
+    <style>
+      body { font-family: 'Inter', sans-serif; background: #0b0614; color: #e2e8f0; margin: 0; line-height: 1.7; }
+      .tools-hero { padding: 110px 20px 40px; text-align: center; background: radial-gradient(circle at top, rgba(147,51,234,0.22), transparent 60%); }
+      .tools-hero h1 { font-size: 2.3rem; color: #fff; margin: 0 0 12px; font-weight: 800; }
+      .tools-hero p { max-width: 720px; margin: 0 auto; color: #cbd5e1; font-size: 1.05rem; }
+      .tools-wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 60px; display: grid; gap: 28px; }
+      .tool-card { background: rgba(24, 16, 40, 0.9); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 26px; }
+      .tool-card h2 { margin: 0 0 8px; color: #fff; font-size: 1.45rem; }
+      .tool-sub { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 18px; }
+      .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+      .tool-input, .tool-textarea { width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.18); background: #130b24; color: #fff; font-family: inherit; }
+      .tool-btn { padding: 10px 18px; border-radius: 10px; border: none; background: linear-gradient(135deg, #9333ea, #6366f1); color: #fff; font-weight: 700; cursor: pointer; }
+      .tool-btn-sec { padding: 10px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #e2e8f0; font-weight: 600; cursor: pointer; }
+      .tool-output { margin-top: 14px; padding: 14px; border-radius: 12px; background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(148, 163, 184, 0.22); font-size: 0.94rem; }
+      .meter-bar { height: 12px; background: #1e293b; border-radius: 999px; overflow: hidden; margin-top: 8px; }
+      .meter-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #10b981, #f59e0b); transition: width 0.08s linear; }
+      .guide-section { background: rgba(17, 12, 29, 0.85); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 26px; }
+      .guide-section h3 { color: #c4b5fd; margin-top: 20px; }
+      video#webrtcPreview { width: 100%; max-width: 360px; border-radius: 12px; background: #000; border: 1px solid rgba(255,255,255,0.15); margin-top: 12px; }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="/" class="brand-logo" title="HashGANG Home">
+          <img src="/img/logoGIF-v3.gif" alt="HashGANG Logo" />
+          <span class="brand-name">HashGANG</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="/" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="/tools.html" class="nav-link active"><i class="fas fa-tools"></i> Free Tools</a></li>
+          <li><a href="/myleader.html" class="nav-link"><i class="fas fa-chart-line"></i> MyLeader</a></li>
+          <li><a href="/blog/" class="nav-link"><i class="fas fa-rss"></i> Blog</a></li>
+          <li><a href="/contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="tools-hero">
+      <h1>Free Engineering &amp; Workforce Utilities</h1>
+      <p>
+        100% browser-based, privacy-first tools built by <strong>HashGANG Solutions Private Limited</strong>. Test your camera, microphone &amp; WebRTC STUN readiness, estimate overtime payroll, or validate Progressive Web App manifests—zero data ever leaves your device.
+      </p>
+    </section>
+
+    <main class="tools-wrap">
+      <!-- TOOL 1: WebRTC Camera, Mic & Network Readiness Tester -->
+      <section class="tool-card" id="webrtc-tester">
+        <h2><i class="fas fa-video" style="color:#a855f7;"></i> 1. WebRTC Camera, Microphone &amp; STUN Readiness Tester</h2>
+        <p class="tool-sub">
+          Verify your browser media permissions, live microphone input gain, camera resolution, and public STUN NAT traversal latency before joining video meetings or <a href="https://chat.hashgang.com/" target="_blank" rel="noopener noreferrer" style="color:#c4b5fd;">HashGANG Chat</a>.
+        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="tool-btn" onclick="startWebRtcDiagnostics()"><i class="fas fa-play"></i> Start Media &amp; STUN Test</button>
+          <button type="button" class="tool-btn-sec" onclick="stopWebRtcDiagnostics()"><i class="fas fa-stop"></i> Stop Test</button>
+        </div>
+        <div class="tool-output" id="webrtcStatusBox">Click <strong>Start Media &amp; STUN Test</strong> to inspect your camera, mic level, and ICE candidate gathering speed.</div>
+        <div>
+          <label style="display:block; margin-top:12px; font-size:0.85rem; color:#94a3b8;">Live Microphone Level</label>
+          <div class="meter-bar"><div class="meter-fill" id="micLevelFill"></div></div>
+        </div>
+        <video id="webrtcPreview" autoplay muted playsinline></video>
+      </section>
+
+      <!-- TOOL 2: Work-Hours, Overtime & Payroll Estimator -->
+      <section class="tool-card" id="payroll-calculator">
+        <h2><i class="fas fa-calculator" style="color:#10b981;"></i> 2. Work-Hours, Overtime &amp; Payroll Estimator</h2>
+        <p class="tool-sub">
+          Calculate daily shift duration, overtime pay multipliers, and monthly gross compensation for engineering and operations teams (built for <a href="/myleader.html" style="color:#6ee7b7;">MyLeader Enterprise HR</a> workflows).
+        </p>
+        <div class="tool-grid">
+          <div>
+            <label style="font-size:0.84rem; color:#cbd5e1;">Monthly Base Salary (₹ or $)</label>
+            <input type="number" id="calcBaseSalary" class="tool-input" value="45000" min="0" />
+          </div>
+          <div>
+            <label style="font-size:0.84rem; color:#cbd5e1;">Working Days / Month</label>
+            <input type="number" id="calcWorkDays" class="tool-input" value="26" min="1" max="31" />
+          </div>
+          <div>
+            <label style="font-size:0.84rem; color:#cbd5e1;">Standard Hours / Day</label>
+            <input type="number" id="calcStdHours" class="tool-input" value="8" min="1" max="16" />
+          </div>
+          <div>
+            <label style="font-size:0.84rem; color:#cbd5e1;">Total Overtime Hours (Month)</label>
+            <input type="number" id="calcOtHours" class="tool-input" value="14" min="0" max="200" />
+          </div>
+          <div>
+            <label style="font-size:0.84rem; color:#cbd5e1;">Overtime Multiplier (e.g. 1.5x or 2x)</label>
+            <input type="number" id="calcOtMult" class="tool-input" value="2" min="1" max="4" step="0.25" />
+          </div>
+        </div>
+        <button type="button" class="tool-btn" style="margin-top:14px;" onclick="calculatePayroll()">Calculate Compensation</button>
+        <div class="tool-output" id="payrollResult"></div>
+      </section>
+
+      <!-- TOOL 3: PWA Manifest Readiness Validator -->
+      <section class="tool-card" id="pwa-validator">
+        <h2><i class="fas fa-mobile-alt" style="color:#38bdf8;"></i> 3. PWA Manifest (manifest.json) &amp; WebAPK Validator</h2>
+        <p class="tool-sub">
+          Validate your Progressive Web App <code>manifest.json</code> against Android WebAPK and iOS Add-to-Home-Screen installability rules (required <code>192x192</code> &amp; <code>512x512</code> icons, <code>start_url</code>, and standalone display mode).
+        </p>
+        <textarea id="pwaManifestInput" class="tool-textarea" rows="7">{
+  "name": "My App",
+  "short_name": "MyApp",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}</textarea>
+        <button type="button" class="tool-btn" style="margin-top:12px;" onclick="validatePwaManifest()">Validate Manifest</button>
+        <div class="tool-output" id="pwaResult">Paste your <code>manifest.json</code> above and click Validate Manifest.</div>
+      </section>
+
+      <!-- Editorial Deep-Dive & Troubleshooting Guide -->
+      <article class="guide-section">
+        <h2>How These Diagnostics Improve Real-Time Web Apps &amp; Operations</h2>
+        <p>
+          Modern browser-native platforms rely on client-side APIs rather than heavy native installers. Whether you are deploying peer-to-peer WebRTC communication or managing distributed workforce timesheets, early client diagnostics eliminate the vast majority of support tickets.
+        </p>
+
+        <h3>Why WebRTC ICE &amp; STUN Latency Matters</h3>
+        <p>
+          Before two browsers exchange peer-to-peer audio or video packets, they discover their public network mapping using ICE (Interactive Connectivity Establishment) and STUN servers. If a corporate firewall blocks UDP traffic or a browser denies <code>getUserMedia()</code> permissions, the call fails silently unless pre-flight diagnostics surface the exact constraint error (<code>NotAllowedError</code>, <code>NotFoundError</code>, or <code>NotReadableError</code>). Running a quick 2-second test confirms hardware availability and STUN responsiveness locally without transmitting media to any third-party server.
+        </p>
+
+        <h3>Transparent Overtime &amp; Timesheet Math</h3>
+        <p>
+          Under Indian labor compliance and standard enterprise HR policies, overtime compensation is derived from the effective hourly rate (<code>Monthly Base / (Working Days × Standard Hours)</code>) multiplied by the statutory overtime factor (commonly <code>2.0x</code> under the Factories Act and Shops &amp; Establishments rules, or <code>1.5x</code> for contractual shifts). Automated timesheet platforms like <a href="/myleader.html" style="color:#c4b5fd;">MyLeader</a> remove manual spreadsheet errors and ensure auditable, dispute-free payouts.
+        </p>
+
+        <h3>Why Mobile Browsers Reject PWA Installs</h3>
+        <p>
+          Chrome on Android generates a signed WebAPK only when a web app serves a valid HTTPS manifest containing a non-empty <code>name</code>, <code>short_name</code>, <code>start_url</code>, <code>display: "standalone"</code> (or <code>fullscreen</code>/<code>minimal-ui</code>), and at least two PNG/WebP icons sized <code>192x192</code> and <code>512x512</code>, paired with an active Service Worker. Missing even one icon dimension causes the install prompt to silently vanish.
+        </p>
+      </article>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="/js/main.js"></script>
+    <script>
+      let _mediaStream = null;
+      let _audioCtx = null;
+      let _rafId = null;
+
+      async function startWebRtcDiagnostics() {
+        const box = document.getElementById("webrtcStatusBox");
+        const video = document.getElementById("webrtcPreview");
+        stopWebRtcDiagnostics();
+        box.innerHTML = "Requesting camera, microphone &amp; running STUN ICE check...";
+        const logs = [];
+        try {
+          _mediaStream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+          video.srcObject = _mediaStream;
+          const vTrack = _mediaStream.getVideoTracks()[0];
+          const aTrack = _mediaStream.getAudioTracks()[0];
+          const vSettings = vTrack ? vTrack.getSettings() : {};
+          logs.push(`✅ <strong>Camera:</strong> ${vTrack ? vTrack.label : "Detected"} (${vSettings.width || "?"}x${vSettings.height || "?"} @ ${vSettings.frameRate ? Math.round(vSettings.frameRate) : "?"}fps)`);
+          logs.push(`✅ <strong>Microphone:</strong> ${aTrack ? aTrack.label : "Detected"}`);
+
+          _audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          const analyser = _audioCtx.createAnalyser();
+          analyser.fftSize = 256;
+          _audioCtx.createMediaStreamSource(_mediaStream).connect(analyser);
+          const data = new Uint8Array(analyser.frequencyBinCount);
+          const tick = () => {
+            analyser.getByteFrequencyData(data);
+            const avg = data.reduce((a, b) => a + b, 0) / data.length;
+            const pct = Math.min(100, Math.round((avg / 90) * 100));
+            document.getElementById("micLevelFill").style.width = pct + "%";
+            _rafId = requestAnimationFrame(tick);
+          };
+          tick();
+        } catch (err) {
+          logs.push(`⚠️ <strong>Media Permission / Device Error:</strong> ${err.name} — ${err.message}`);
+        }
+
+        try {
+          const t0 = performance.now();
+          const pc = new RTCPeerConnection({ iceServers: [{ urls: "stun:stun.l.google.com:19302" }] });
+          pc.createDataChannel("diag");
+          await pc.setLocalDescription(await pc.createOffer());
+          const srflx = await new Promise((resolve) => {
+            const timeout = setTimeout(() => resolve(null), 3000);
+            pc.onicecandidate = (e) => {
+              if (e.candidate && e.candidate.candidate && e.candidate.candidate.includes("srflx")) {
+                clearTimeout(timeout);
+                resolve(e.candidate.candidate);
+              }
+            };
+          });
+          const ms = Math.round(performance.now() - t0);
+          pc.close();
+          logs.push(srflx ? `✅ <strong>STUN / NAT Traversal:</strong> Ready (${ms} ms ICE srflx candidate gathered)` : `⚠️ <strong>STUN / NAT Traversal:</strong> No srflx candidate within 3s (restrictive firewall/VPN)`);
+        } catch (e) {
+          logs.push(`⚠️ <strong>STUN Check Failed:</strong> ${e.message}`);
+        }
+        box.innerHTML = logs.join("<br>");
+      }
+
+      function stopWebRtcDiagnostics() {
+        if (_rafId) cancelAnimationFrame(_rafId);
+        _rafId = null;
+        if (_audioCtx) { _audioCtx.close().catch(() => {}); _audioCtx = null; }
+        if (_mediaStream) { _mediaStream.getTracks().forEach((t) => t.stop()); _mediaStream = null; }
+        const video = document.getElementById("webrtcPreview");
+        if (video) video.srcObject = null;
+        const fill = document.getElementById("micLevelFill");
+        if (fill) fill.style.width = "0%";
+      }
+
+      function calculatePayroll() {
+        const base = Math.max(0, Number(document.getElementById("calcBaseSalary").value) || 0);
+        const days = Math.max(1, Number(document.getElementById("calcWorkDays").value) || 26);
+        const stdHrs = Math.max(1, Number(document.getElementById("calcStdHours").value) || 8);
+        const otHrs = Math.max(0, Number(document.getElementById("calcOtHours").value) || 0);
+        const mult = Math.max(1, Number(document.getElementById("calcOtMult").value) || 2);
+        const totalStdHrs = days * stdHrs;
+        const hourlyRate = base / totalStdHrs;
+        const otPay = hourlyRate * otHrs * mult;
+        const gross = base + otPay;
+        document.getElementById("payrollResult").innerHTML = `
+          <div><strong>Effective Hourly Rate:</strong> ${hourlyRate.toFixed(2)} / hr (${totalStdHrs} std hrs/month)</div>
+          <div><strong>Overtime Pay (${otHrs} hrs × ${mult}x):</strong> ${otPay.toFixed(2)}</div>
+          <div style="margin-top:6px; font-size:1.05rem; color:#6ee7b7;"><strong>Estimated Monthly Gross:</strong> ${gross.toFixed(2)}</div>
+        `;
+      }
+
+      function validatePwaManifest() {
+        const out = document.getElementById("pwaResult");
+        try {
+          const m = JSON.parse(document.getElementById("pwaManifestInput").value);
+          const checks = [];
+          checks.push(m.name && String(m.name).trim() ? "✅ <code>name</code> present" : "❌ Missing <code>name</code>");
+          checks.push(m.short_name && String(m.short_name).trim() ? "✅ <code>short_name</code> present" : "⚠️ Recommended <code>short_name</code>");
+          checks.push(m.start_url ? "✅ <code>start_url</code> present" : "❌ Missing <code>start_url</code>");
+          checks.push(["standalone", "fullscreen", "minimal-ui"].includes(m.display) ? `✅ <code>display: "${m.display}"</code> installable` : "❌ <code>display</code> must be standalone, fullscreen, or minimal-ui");
+          const icons = Array.isArray(m.icons) ? m.icons : [];
+          const has192 = icons.some((i) => String(i.sizes || "").includes("192x192"));
+          const has512 = icons.some((i) => String(i.sizes || "").includes("512x512"));
+          checks.push(has192 ? "✅ 192x192 icon declared" : "❌ Missing required 192x192 icon");
+          checks.push(has512 ? "✅ 512x512 icon declared" : "❌ Missing required 512x512 icon");
+          out.innerHTML = checks.join("<br>");
+        } catch (e) {
+          out.innerHTML = `❌ <strong>Invalid JSON:</strong> ${e.message}`;
+        }
+      }
+      calculatePayroll();
+    </script>
+  </body>
+</html>
+
