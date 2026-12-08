@@ -163,11 +163,23 @@
         <p>
           Chrome on Android generates a signed WebAPK only when a web app serves a valid HTTPS manifest containing a non-empty <code>name</code>, <code>short_name</code>, <code>start_url</code>, <code>display: "standalone"</code> (or <code>fullscreen</code>/<code>minimal-ui</code>), and at least two PNG/WebP icons sized <code>192x192</code> and <code>512x512</code>, paired with an active Service Worker. Missing even one icon dimension causes the install prompt to silently vanish.
         </p>
+
+        <h3>Frequently Asked Questions</h3>
+        <p>
+          <strong>Do these tools upload my audio, video, or salary numbers to any server?</strong><br />
+          No. All three utilities execute 100% locally inside your browser using standard Web APIs (<code>navigator.mediaDevices</code>, <code>RTCPeerConnection</code>, and client-side JavaScript). No camera frames, audio samples, payroll figures, or manifest JSON payloads are ever transmitted to HashGANG servers.
+        </p>
+        <p>
+          <strong>Why did the STUN connectivity test report a restrictive firewall?</strong><br />
+          If your corporate Wi-Fi, university network, or VPN blocks outbound UDP ports, browser WebRTC cannot gather a server-reflexive (<code>srflx</code>) ICE candidate. Switching to mobile data or allowing UDP port 19302/3478 typically restores peer-to-peer connectivity immediately.
+        </p>
       </article>
     </main>
 
-    <div id="footer-placeholder"></div>
-    <script src="/js/main.js"></script>
+    <div id="footer"></div>
+    <script>
+      fetch('/footer.html').then(r => r.ok ? r.text() : '').then(h => { if (h) document.getElementById('footer').innerHTML = h; }).catch(() => {});
+    </script>
     <script>
       let _mediaStream = null;
       let _audioCtx = null;
